@@ -27,6 +27,7 @@ TAIL = """  </main>
   <div id="site-footer"></div>
   <script src="js/layout.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/squares.js"></script>
   <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6ae95079d8e76540febc87e0" data-source="WEB_USER"></script>
 </body>
 </html>
@@ -76,26 +77,15 @@ write("nosotros.html", "Nosotros | Trust Insurance Services", "About | Trust Ins
       </video>
       <button class="sound-btn" type="button" aria-pressed="false" aria-label="Activar sonido" title="Activar sonido">{SOUND_OFF}{SOUND_ON}</button>
     </section>
-    <section class="page-hero gridbg">
-      <div class="container">
+    <section class="page-hero gridbg" data-squares>
+      <div class="container about-hero">
+        <div>
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/inicio" data-en="Home">Inicio</a><span data-en="About">Nosotros</span></nav>
         <p class="eyebrow reveal" data-en="About us">Sobre nosotros</p>
         <h1 class="reveal" style="--d:.08s" data-en="Insurance with a <em>human face</em>">Seguros con <em>rostro humano</em></h1>
         <p class="lead reveal" style="--d:.16s" data-en="At Trust Insurance we work to give you real peace and security. We help you choose the right coverage in Florida, comparing 100+ options to find the perfect balance between price and protection.">En Trust Insurance trabajamos para darte paz y seguridad real. Te ayudamos a elegir la cobertura ideal en Florida, comparando entre más de 100 opciones para encontrar el equilibrio perfecto entre precio y respaldo.</p>
-      </div>
-    </section>
-
-    <section class="section bg-navy gridbg">
-      <div class="container split">
-        <div class="reveal">
-          <p class="eyebrow" data-en="Our purpose">Nuestro propósito</p>
-          <h2 data-en="Protect what you've worked <em>so hard</em> for">Proteger lo que tanto <em>has trabajado</em></h2>
         </div>
-        <div class="reveal" style="--d:.1s">
-          <div class="photo-card" style="background-image:url(assets/img/about/formulario.jpg);margin-bottom:32px" role="img" aria-label="Formulario de seguro en tableta"></div>
-          <p class="lead" data-en="Insurance is only valuable when you understand it. That's why we explain each coverage, deductible and exclusion in plain language, and we stay by your side before, during and after you buy your policy.">Un seguro solo vale cuando lo entiendes. Por eso te explicamos cada cobertura, deducible y exclusión en lenguaje claro, y te acompañamos antes, durante y después de contratar tu póliza.</p>
-          <p class="lead" data-en="We are a Miami-based agency serving clients across Florida in Spanish and English.">Somos una agencia con sede en Miami que atiende clientes en todo Florida, en español e inglés.</p>
-        </div>
+        <img class="about-mark reveal" style="--d:.2s" src="assets/isotipo-640.png" width="640" height="705" alt="" aria-hidden="true">
       </div>
     </section>
 

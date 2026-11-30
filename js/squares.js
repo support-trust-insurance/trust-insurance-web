@@ -1,15 +1,14 @@
-// Cuadrícula interactiva del hero: los cuadros se encienden en azul al pasar el cursor
-// y se apagan despacio. Los cuadros bajo el texto y el cotizador no se activan.
-(function () {
-  var hero = document.querySelector('[data-squares]');
-  if (!hero) return;
+// Cuadrícula interactiva: los cuadros se encienden en naranja al pasar el cursor
+// y se apagan despacio. Los cuadros bajo el texto, el cotizador y el isotipo no se activan.
+// Se activa en cada sección con el atributo data-squares (hero de inicio y portada de Nosotros).
+document.querySelectorAll('[data-squares]').forEach(function (hero) {
 
   var holder = document.createElement('div');
   holder.className = 'squares';
   holder.setAttribute('aria-hidden', 'true');
   hero.insertBefore(holder, hero.firstChild);
 
-  var cell = 88, cols = 0, rows = 0, cells = [], lit = null, keep = 'h1, .eyebrow, .lead, .hero-actions, .chips, .quote-card';
+  var cell = 88, cols = 0, rows = 0, cells = [], lit = null, keep = 'h1, .eyebrow, .lead, .hero-actions, .chips, .quote-card, .crumbs, .about-mark';
 
   function size() {
     cell = parseFloat(getComputedStyle(hero).getPropertyValue('--cell')) || 88;
@@ -70,4 +69,4 @@
   hero.addEventListener('pointermove', light);
   hero.addEventListener('pointerdown', light);
   hero.addEventListener('pointerleave', clear);
-})();
+});

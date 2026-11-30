@@ -478,14 +478,14 @@ body.page-contact .mobile-bar { display: none; }
 }
 
 /* Cuadrícula interactiva del hero (efecto BoostLab) */
-.hero { --cell: 88px; --blue: var(--orange); }
-.hero.has-squares::before { display: none; }
+[data-squares] { --cell: 88px; --blue: var(--orange); }
+[data-squares].has-squares::before { display: none; }
 .squares { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; mask-image: linear-gradient(180deg, #000 70%, rgba(0,0,0,.45)); }
 .squares-row { display: flex; }
 .sq { flex: none; width: var(--cell); height: var(--cell); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background-color: transparent; transition: background-color 2s ease; opacity: 0; animation: sq-in .9s ease-out forwards; animation-delay: calc(var(--r) * .05s + var(--c) * .012s); }
 .sq.lit { background-color: var(--blue); transition: background-color .15s; }
 @keyframes sq-in { from { opacity: 0; transform: scale(.8) translateY(20px); } to { opacity: 1; transform: none; } }
-@media (max-width: 680px) { .hero { --cell: 64px; } }
+@media (max-width: 680px) { [data-squares] { --cell: 64px; } }
 @media (prefers-reduced-motion: reduce) { .sq { opacity: 1; } }
 
 /* Sobre nosotros: banda azul minimalista */
@@ -512,3 +512,8 @@ body.page-contact .mobile-bar { display: none; }
 .sound-btn svg { width: 26px; height: 26px; }
 .sound-btn .i-on { display: none; } .sound-btn.on .i-on { display: block; } .sound-btn.on .i-off { display: none; }
 @media (max-width: 680px) { .sound-btn { right: 16px; bottom: 96px; width: 50px; height: 50px; } }
+
+/* Portada de Nosotros: texto a la izquierda, isotipo a la derecha */
+.about-hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, .65fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
+.about-mark { width: min(100%, 340px); height: auto; justify-self: center; filter: drop-shadow(0 30px 50px rgba(246,90,19,.25)); }
+@media (max-width: 960px) { .about-hero { grid-template-columns: minmax(0, 1fr); } .about-mark { width: 200px; justify-self: start; } }
