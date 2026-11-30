@@ -117,8 +117,11 @@ p { margin: 0 0 1em; }
 .drop-menu strong { display: block; font-size: .92rem; line-height: 1.2; }
 .drop-menu small { color: var(--muted); font-size: .78rem; }
 .header-actions { display: flex; align-items: center; gap: 8px; }
-.lang-toggle { background: transparent; color: var(--ice); border: 1px solid rgba(250,254,255,.35); border-radius: var(--pill); padding: 8px 14px; cursor: pointer; font-size: .72rem; font-weight: 700; letter-spacing: .1em; }
-.lang-toggle:hover { background: rgba(250,254,255,.12); }
+.lang-switch { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid rgba(250,254,255,.35); border-radius: var(--pill); }
+.lang-switch button { background: transparent; color: var(--ice); border: 0; border-radius: var(--pill); padding: 7px 12px; cursor: pointer; font-size: .72rem; font-weight: 700; letter-spacing: .06em; opacity: .7; transition: background-color .2s, color .2s, opacity .2s; }
+.lang-switch button:hover { opacity: 1; }
+.lang-switch button[aria-pressed="true"] { background: var(--ice); color: var(--navy); opacity: 1; cursor: default; }
+@media (max-width: 680px) { .lang-switch button { padding: 6px 9px; font-size: .66rem; letter-spacing: .03em; } }
 .menu-toggle { display: none; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(250,254,255,.12); cursor: pointer; position: relative; }
 .menu-toggle span, .menu-toggle::before, .menu-toggle::after { content: ""; position: absolute; left: 13px; right: 13px; height: 2px; background: var(--ice); transition: .3s var(--ease); }
 .menu-toggle::before { top: 16px; } .menu-toggle span { top: 21px; } .menu-toggle::after { top: 26px; }
@@ -336,7 +339,7 @@ p { margin: 0 0 1em; }
 .info-card { background: var(--navy); color: var(--ice); border-radius: var(--r-lg); padding: clamp(28px, 3vw, 44px); display: grid; gap: 26px; }
 .info-card h3 { font-size: 1.8rem; }
 .info-item small { display: block; font-size: .7rem; font-weight: 700; letter-spacing: .2em; color: var(--orange); margin-bottom: 4px; }
-.info-item a, .info-item span { font: 500 1.35rem var(--font-display); text-decoration: none; word-break: break-word; }
+.info-item a, .info-item span { font: 600 1.15rem/1.5 var(--font-body); text-decoration: none; word-break: break-word; }
 .map-card { margin-top: 20px; border-radius: var(--r-lg); background: var(--sky); padding: 28px; position: relative; overflow: hidden; }
 .map-card.gridbg::before { mask-image: none; }
 

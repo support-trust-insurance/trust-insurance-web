@@ -28,12 +28,13 @@
     });
     var waText = lang === 'en' ? 'Hello! I would like to get an insurance quote.' : 'Hola, quisiera cotizar un seguro.';
     doc.querySelectorAll('a[data-wa]').forEach(function (a) { a.href = a.href.split('?text=')[0] + '?text=' + encodeURIComponent(waText); });
-    var t = doc.getElementById('lang-toggle'); if (t) t.textContent = lang === 'es' ? 'English' : 'Español';
+    doc.querySelectorAll('.lang-switch [data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
     try { localStorage.setItem('trust-lang', lang); } catch (e) {}
   }
   function T(es, en) { return lang === 'en' ? en : es; }
-  var langBtn = doc.getElementById('lang-toggle');
-  if (langBtn) langBtn.addEventListener('click', function () { lang = lang === 'es' ? 'en' : 'es'; applyLang(); });
+  doc.querySelectorAll('.lang-switch [data-lang]').forEach(function (b) {
+    b.addEventListener('click', function () { if (lang !== b.dataset.lang) { lang = b.dataset.lang; applyLang(); } });
+  });
   var yr = doc.getElementById('year'); if (yr) yr.textContent = new Date().getFullYear();
   applyLang();
 

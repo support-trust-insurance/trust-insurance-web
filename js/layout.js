@@ -50,7 +50,7 @@
         '<a class="btn nav-cta" href="tel:+13054190338" data-en="Get a quote">Cotizar ahora</a>' +
       '</nav>' +
       '<div class="header-actions">' +
-        '<button class="lang-toggle" id="lang-toggle" type="button" aria-label="Cambiar idioma / Change language">English</button>' +
+        '<div class="lang-switch" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" lang="es">Español</button><button type="button" data-lang="en" lang="en">English</button></div>' +
         '<a class="btn btn-sm" href="tel:+13054190338" data-en="Get a quote">Cotizar ahora</a>' +
         '<button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menú / Menu"><span></span></button>' +
       '</div>' +
