@@ -77,7 +77,7 @@
         '<div><h4 data-en="Contact">Contacto</h4><ul>' +
           '<li><a href="tel:+13054190338">(305) 419-0338</a></li>' +
           '<li><a href="mailto:info@trustinsuranceservices.com">info@trustinsuranceservices.com</a></li>' +
-          '<li><a href="https://maps.google.com/?q=10505+NW+112th+Ave+Ste+11+Miami+FL+33178" target="_blank" rel="noopener">10505 NW 112th Ave Ste 11,<br>Miami, FL 33178</a></li></ul></div>' +
+          '<li>10505 NW 112th Ave Ste 11B,<br>Miami, FL 33178</li></ul></div>' +
       '</div>' +
       '<div class="footer-bottom"><span>© <span id="year"></span> Trust Insurance Services. <span data-en="All rights reserved.">Todos los derechos reservados.</span></span>' +
       '<span><a href="/privacidad" data-en="Privacy policy">Política de privacidad</a> · <a href="/terminos" data-en="Terms &amp; conditions">Términos y condiciones</a></span></div>' +

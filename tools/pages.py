@@ -336,7 +336,7 @@ def legal_page(file, title, title_en, eyebrow, eyebrow_en, h1, h1_en, intro, int
       <div class="container">
 {cta().replace('<section class="section" style="padding-bottom:0">','').replace('</section>','').replace('      <div class="container">','',1)}    </section>""".rstrip() + "\n")
 
-CONTACT_ES = f"{ENTITY} · info@trustinsuranceservices.com · (305) 419-0338 · 10505 NW 112th Ave Ste 11, Miami, FL 33178."
+CONTACT_ES = f"{ENTITY} · info@trustinsuranceservices.com · (305) 419-0338 · 10505 NW 112th Ave Ste 11B, Miami, FL 33178."
 CONTACT_EN = CONTACT_ES
 
 legal_page("terminos.html", "Términos y condiciones | Trust Insurance Services", "Terms & conditions | Trust Insurance Services",
@@ -465,9 +465,8 @@ write("contacto.html", "Contacto y cotización | Trust Insurance Services", "Con
             <h3 data-en="Prefer to talk <em>to a person?</em>">¿Prefieres hablar <em>con una persona?</em></h3>
             <div class="info-item"><small data-en="PHONE">TELÉFONO</small><a href="tel:+13054190338">(305) 419-0338</a></div>
             <div class="info-item"><small>EMAIL</small><a href="mailto:info@trustinsuranceservices.com">info@trustinsuranceservices.com</a></div>
-            <div class="info-item"><small data-en="ADDRESS">DIRECCIÓN</small><span>10505 NW 112th Ave Ste 11,<br>Miami, FL 33178</span></div>
+            <div class="info-item"><small data-en="ADDRESS">DIRECCIÓN</small><span>10505 NW 112th Ave Ste 11B,<br>Miami, FL 33178</span></div>
             <a class="btn btn-wa" href="https://wa.me/13054190338?text=" data-wa target="_blank" rel="noopener"><i data-icon="whatsapp"></i><span data-en="Chat on WhatsApp">Escríbenos por WhatsApp</span></a>
-            <a class="btn btn-white" href="https://maps.google.com/?q=10505+NW+112th+Ave+Ste+11+Miami+FL+33178" target="_blank" rel="noopener" data-en="Get directions">Cómo llegar</a>
           </div>
         </aside>
       </div>
