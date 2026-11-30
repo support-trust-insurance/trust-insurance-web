@@ -109,6 +109,32 @@
     });
   }
 
+  /* ---------- Portada en video con sonido (Nosotros) ---------- */
+  var vh = doc.querySelector('.video-hero');
+  if (vh) {
+    var vid = vh.querySelector('video'), sb = vh.querySelector('.sound-btn');
+    var fit = function () {
+      var tb = doc.querySelector('.topbar'), hd = doc.querySelector('.site-header');
+      root.style.setProperty('--topbar-h', (tb ? tb.offsetHeight : 0) + 'px');
+      root.style.setProperty('--header-h', (hd ? hd.offsetHeight : 0) + 'px');
+    };
+    var paint = function () {
+      sb.classList.toggle('on', !vid.muted);
+      sb.setAttribute('aria-pressed', String(!vid.muted));
+      var label = vid.muted ? T('Activar sonido', 'Turn sound on') : T('Silenciar', 'Mute');
+      sb.setAttribute('aria-label', label); sb.title = label;
+    };
+    fit(); addEventListener('resize', fit);
+    // Se intenta con sonido; si el navegador lo bloquea, arranca en silencio y el botón lo activa.
+    vid.muted = false;
+    var tryPlay = vid.play();
+    if (tryPlay && tryPlay.catch) tryPlay.catch(function () { vid.muted = true; vid.play().catch(function () {}); paint(); });
+    sb.addEventListener('click', function () { vid.muted = !vid.muted; if (vid.paused) vid.play().catch(function () {}); paint(); });
+    vid.addEventListener('volumechange', paint);
+    doc.addEventListener('click', function (e) { if (e.target.closest('.lang-switch')) paint(); });
+    paint();
+  }
+
   /* ---------- Asistente de cotización (contacto) ---------- */
   var wz = doc.getElementById('wizard');
   if (wz) {

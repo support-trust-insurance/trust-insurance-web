@@ -503,3 +503,12 @@ body.page-contact .mobile-bar { display: none; }
 .ab-cta .btn:hover::after { transform: translateX(8px); }
 @media (max-width: 680px) { .ab-cta .btn { font-size: 1rem; padding: 18px 32px; } }
 @media (max-width: 680px) { .ab-stats { grid-template-columns: 1fr; gap: 36px; } }
+
+/* Portada en video (Nosotros) */
+.video-hero { position: relative; height: calc(100svh - var(--topbar-h, 38px)); min-height: 420px; margin-top: calc(-1 * var(--header-h, 82px)); background: var(--navy-deep); overflow: hidden; }
+.video-hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: var(--navy-deep) url(/assets/video/nosotros-poster.jpg) center / cover no-repeat; }
+.sound-btn { position: absolute; right: 24px; bottom: 24px; z-index: 2; display: grid; place-items: center; width: 56px; height: 56px; padding: 0; border-radius: 50%; border: 1px solid rgba(250,254,255,.35); background: rgba(0,19,43,.62); backdrop-filter: blur(10px); color: var(--ice); cursor: pointer; transition: background-color .2s, transform .2s var(--ease); }
+.sound-btn:hover { background: var(--orange); border-color: var(--orange); transform: scale(1.06); }
+.sound-btn svg { width: 26px; height: 26px; }
+.sound-btn .i-on { display: none; } .sound-btn.on .i-on { display: block; } .sound-btn.on .i-off { display: none; }
+@media (max-width: 680px) { .sound-btn { right: 16px; bottom: 96px; width: 50px; height: 50px; } }

@@ -44,6 +44,10 @@ Texto blanco sobre naranja ≈ 3,4:1: solo en botones de texto grande y en negri
 
 `services/` (4 fotos nuevas, jpg 1400 px; originales pesados en `assets/originals/`, fuera de git) · `people/` (retratos de testimonios, 220 px) · `about/` (formulario en tableta). Todas optimizadas (≈1,8 MB en total); originales de varios MB descartados.
 
+## Video (`assets/video/`)
+
+Portada de Nosotros: `nosotros-1080.mp4` (escritorio, ~10,7 MB) y `nosotros-720.mp4` (móvil, ~5,7 MB), H.264 + AAC con el índice al inicio para que arranque rápido; `nosotros-poster.jpg` se ve mientras carga. Se convirtieron desde el `.mov` original de LeadConnector (46 MB, 4K, HEVC) con el sistema de video de macOS.
+
 ## Estructura del sitio
 
 `index` · `nosotros` · `servicios` · `seguro-auto` · `seguro-hogar` · `seguro-comercial` · `seguro-salud` · `contacto` (asistente de 3 pasos) · `privacidad` · `terminos`

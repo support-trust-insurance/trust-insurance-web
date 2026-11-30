@@ -64,8 +64,18 @@ def cta(h="Tu cobertura ideal está a <em>una llamada</em>", h_en="Your ideal co
     return CTA.format(h=h, h_en=h_en, href=href)
 
 # ---------------------------------------------------------------- NOSOTROS
+SOUND_ON = '<svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.500 8.500 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
+SOUND_OFF = '<svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="m16 9 6 6m0-6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
+
 write("nosotros.html", "Nosotros | Trust Insurance Services", "About | Trust Insurance Services",
  "Agencia de seguros en Florida enfocada en elegir la cobertura ideal comparando más de 100 opciones.", f"""
+    <section class="video-hero" aria-label="Video Trust Insurance">
+      <video muted loop playsinline preload="auto" poster="/assets/video/nosotros-poster.jpg">
+        <source src="/assets/video/nosotros-720.mp4" type="video/mp4" media="(max-width: 767px)">
+        <source src="/assets/video/nosotros-1080.mp4" type="video/mp4">
+      </video>
+      <button class="sound-btn" type="button" aria-pressed="false" aria-label="Activar sonido" title="Activar sonido">{SOUND_OFF}{SOUND_ON}</button>
+    </section>
     <section class="page-hero gridbg">
       <div class="container">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/inicio" data-en="Home">Inicio</a><span data-en="About">Nosotros</span></nav>
