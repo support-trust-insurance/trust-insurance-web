@@ -89,16 +89,67 @@ write("nosotros.html", "Nosotros | Trust Insurance Services", "About | Trust Ins
       </div>
     </section>
 
-    <section class="section">
+    <section class="section values">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow" data-en="Our values">Nuestros valores</p>
           <h2 data-en="What guides <em>every conversation</em>">Lo que guía <em>cada conversación</em></h2>
         </div>
-        <div class="cov-grid">
-          <div class="cov reveal"><span class="ico" data-icon="doc"></span><h3 data-en="Transparency">Transparencia</h3><p data-en="We explain every detail clearly, with no fine print surprises.">Te explicamos cada detalle con claridad, sin sorpresas en la letra pequeña.</p></div>
-          <div class="cov reveal" style="--d:.08s"><span class="ico" data-icon="people"></span><h3 data-en="Closeness">Cercanía</h3><p data-en="We accompany you step by step, from the first quote to the claim.">Te acompañamos paso a paso, desde la primera cotización hasta el reclamo.</p></div>
-          <div class="cov reveal" style="--d:.16s"><span class="ico" data-icon="bolt"></span><h3 data-en="Speed">Rapidez</h3><p data-en="We handle your paperwork without hassle or delays.">Resolvemos tus gestiones sin complicaciones ni demoras.</p></div>
+        <div class="vals-track" style="--n: 3">
+        <div class="vals" data-vals>
+          <div class="vals-cards">
+            <article class="val-card vc-1" data-i="0">
+              <h3 data-en="We explain <em>every detail</em>">Te explicamos <em>cada detalle</em></h3>
+              <div class="mock">
+                <div class="mock-head"><span class="mock-ico" data-icon="doc"></span><div><strong data-en="Auto policy">Póliza de Auto</strong><small data-en="Coverage summary">Resumen de coberturas</small></div></div>
+                <div class="mock-row"><span data-en="Liability">Responsabilidad civil</span><b class="ok" data-en="Included ✓">Incluida ✓</b></div>
+                <div class="mock-row"><span data-en="Collision">Colisión</span><b class="ok" data-en="Included ✓">Incluida ✓</b></div>
+                <div class="mock-row"><span data-en="Deductible">Deducible</span><b data-en="Explained to you">Te lo explicamos</b></div>
+                <div class="mock-row"><span data-en="Exclusions">Exclusiones</span><b class="ok" data-en="Reviewed with you ✓">Revisadas contigo ✓</b></div>
+                <p class="mock-note" data-en="No fine print, no surprises.">Sin letra pequeña ni sorpresas.</p>
+              </div>
+            </article>
+            <div class="val-mobile"><h3 data-en="Transparency">Transparencia</h3><p data-en="We explain every coverage, deductible and exclusion in plain language, with no fine print or surprises.">Te explicamos cada cobertura, deducible y exclusión en lenguaje claro, sin letra pequeña ni sorpresas.</p></div>
+
+            <article class="val-card vc-2" data-i="1">
+              <h3 data-en="<em>By your side</em> at every step">A tu lado <em>en cada paso</em></h3>
+              <div class="mock mock-chat">
+                <div class="msg"><img src="assets/img/people/maria.jpg" alt="" width="40" height="40" loading="lazy"><p class="bubble from-client"><b>María</b><span data-en="I had a fender bender this morning. What should I do?">Tuve un choque esta mañana, ¿qué hago?</span></p></div>
+                <div class="msg me"><p class="bubble from-trust"><b>Trust Insurance</b><span data-en="Don't worry, María. We'll guide you through the claim step by step.">Tranquila, María. Te acompañamos paso a paso con el reclamo.</span></p><img src="assets/isotipo-360.png" alt="" width="40" height="40" loading="lazy"></div>
+                <div class="msg"><img src="assets/img/people/maria.jpg" alt="" width="40" height="40" loading="lazy"><span class="typing"><i></i><i></i><i></i></span></div>
+              </div>
+            </article>
+            <div class="val-mobile"><h3 data-en="Closeness">Cercanía</h3><p data-en="We stay with you step by step, from the first quote to the claim. You always talk to a real person.">Te acompañamos paso a paso, desde la primera cotización hasta el reclamo. Siempre hablas con una persona.</p></div>
+
+            <article class="val-card vc-3" data-i="2">
+              <h3 data-en="Answers in <em>minutes</em>">Respuestas en <em>minutos</em></h3>
+              <div class="mock">
+                <div class="mock-head"><span class="mock-ico" data-icon="bolt"></span><div><strong data-en="Your quote">Tu cotización</strong><small data-en="In progress">En proceso</small></div></div>
+                <p class="mock-label" data-en="Comparing 100+ options">Comparando +100 opciones</p>
+                <div class="mock-bar"><i></i></div>
+                <div class="mock-stat"><strong>&lt; 5 min</strong><span data-en="Average reply time">Tiempo promedio de respuesta</span></div>
+                <div class="mock-row"><span data-en="Status">Estado</span><b class="ok" data-en="Quote ready ✓">Cotización lista ✓</b></div>
+              </div>
+            </article>
+            <div class="val-mobile"><h3 data-en="Speed">Rapidez</h3><p data-en="We compare 100+ options and reply in under 5 minutes, without hassle or delays.">Comparamos más de 100 opciones y te respondemos en menos de 5 minutos, sin complicaciones ni demoras.</p></div>
+          </div>
+
+          <div class="vals-side">
+            <div class="vals-sticky">
+              <div class="vals-tabs" role="tablist" aria-label="Valores">
+                <button type="button" role="tab" data-i="0" data-en="Transparency">Transparencia</button>
+                <button type="button" role="tab" data-i="1" data-en="Closeness">Cercanía</button>
+                <button type="button" role="tab" data-i="2" data-en="Speed">Rapidez</button>
+              </div>
+              <div class="vals-desc">
+                <p data-i="0" data-en="We explain every coverage, deductible and exclusion in plain language, with no fine print or surprises.">Te explicamos cada cobertura, deducible y exclusión en lenguaje claro, sin letra pequeña ni sorpresas.</p>
+                <p data-i="1" data-en="We stay with you step by step, from the first quote to the claim. You always talk to a real person.">Te acompañamos paso a paso, desde la primera cotización hasta el reclamo. Siempre hablas con una persona.</p>
+                <p data-i="2" data-en="We compare 100+ options and reply in under 5 minutes, without hassle or delays.">Comparamos más de 100 opciones y te respondemos en menos de 5 minutos, sin complicaciones ni demoras.</p>
+              </div>
+              <a class="btn" href="/contacto" data-en="Get a quote with us">Cotiza con nosotros</a>
+            </div>
+          </div>
+        </div>
         </div>
       </div>
     </section>

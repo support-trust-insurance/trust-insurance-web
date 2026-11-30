@@ -109,6 +109,36 @@
     });
   }
 
+  /* ---------- Nuestros valores: la sección queda fija y el avance del scroll elige la tarjeta (Nosotros) ---------- */
+  var vals = doc.querySelector('[data-vals]');
+  if (vals) {
+    var vTrack = vals.parentElement, vCards = vals.querySelectorAll('.val-card');
+    var vTabs = vals.querySelectorAll('.vals-tabs button'), vDescs = vals.querySelectorAll('.vals-desc p');
+    var vNarrow = matchMedia('(max-width: 960px)'), vCur = -1;
+    var setVal = function (i) {
+      if (i === vCur) return;
+      vCur = i;
+      vTabs.forEach(function (t, k) { t.setAttribute('aria-selected', String(k === i)); });
+      vDescs.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      vCards.forEach(function (c, k) { c.classList.toggle('active', k === i); c.classList.toggle('past', k < i); });
+    };
+    var vSpan = function () { return Math.max(vTrack.offsetHeight - innerHeight, 1); };
+    var onVals = function () {
+      if (vNarrow.matches) { vCards.forEach(function (c) { c.classList.add('active'); c.classList.remove('past'); }); vCur = -1; return; }
+      var p = Math.min(Math.max(-vTrack.getBoundingClientRect().top / vSpan(), 0), 0.9999);
+      setVal(Math.floor(p * vCards.length));
+    };
+    addEventListener('scroll', onVals, { passive: true });
+    addEventListener('resize', onVals);
+    vTabs.forEach(function (t) {
+      t.addEventListener('click', function () {
+        var i = Number(t.dataset.i), top = vTrack.getBoundingClientRect().top + scrollY;
+        scrollTo({ top: top + vSpan() * (i + 0.5) / vCards.length, behavior: reduce ? 'auto' : 'smooth' });
+      });
+    });
+    onVals();
+  }
+
   /* ---------- Portada en video con sonido (Nosotros) ---------- */
   var vh = doc.querySelector('.video-hero');
   if (vh) {
