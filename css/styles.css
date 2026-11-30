@@ -269,7 +269,7 @@ p { margin: 0 0 1em; }
 .social a:hover { background: var(--orange); border-color: var(--orange); text-decoration: none; }
 .social svg { width: 18px; height: 18px; fill: currentColor; }
 .footer-bottom { border-top: 1px solid rgba(250,254,255,.14); padding: 22px 0; font-size: .82rem; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; position: relative; z-index: 1; }
-.footer-big { font: 800 clamp(5rem, 22vw, 20rem)/.8 var(--font-body); letter-spacing: -.04em; color: transparent; -webkit-text-stroke: 1.5px rgba(250,254,255,.12); text-align: center; user-select: none; margin: 0 0 -.06em; pointer-events: none; }
+.footer-big { font: 800 clamp(5rem, 22vw, 20rem)/.8 var(--font-body); letter-spacing: -.04em; color: transparent; -webkit-text-stroke: 1.5px rgba(246,90,19,.55); text-align: center; user-select: none; margin: 0 0 -.06em; pointer-events: none; }
 
 /* Barra móvil */
 .mobile-bar { display: none; }
