@@ -163,7 +163,7 @@
       // Sin backend todavía: se abre el correo del usuario con la solicitud prellenada.
       var body = [T('Seguro', 'Insurance') + ': ' + typeLabel(), T('Nombre', 'Name') + ': ' + val('name'), T('Teléfono', 'Phone') + ': ' + val('phone'),
         'Email: ' + val('email'), T('Código postal', 'ZIP') + ': ' + val('zip'), '', val('message')].join('\n');
-      location.href = 'mailto:hello@trustinsuranceservices.com?subject=' + encodeURIComponent(T('Solicitud de cotización', 'Quote request') + ' — ' + typeLabel()) + '&body=' + encodeURIComponent(body);
+      location.href = 'mailto:info@trustinsuranceservices.com?subject=' + encodeURIComponent(T('Solicitud de cotización', 'Quote request') + ' — ' + typeLabel()) + '&body=' + encodeURIComponent(body);
       steps.forEach(function (s) { s.classList.remove('active'); });
       doc.getElementById('wiz-done').classList.add('active');
       dots.forEach(function (d) { d.classList.add('on'); });

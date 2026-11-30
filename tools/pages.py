@@ -41,7 +41,7 @@ CTA = """    <section class="section" style="padding-bottom:0">
             <p data-en="Our team is ready to help you find the right insurance. Reach us through any channel.">Nuestro equipo está listo para ayudarte a encontrar el seguro perfecto. Contáctanos por cualquier canal.</p>
           </div>
           <div class="cta-actions">
-            <a class="tel" href="tel:+17868078559">(786) 807-8559</a>
+            <a class="tel" href="tel:+13054190338">(305) 419-0338</a>
             <a class="btn btn-navy" href="https://wa.me/13054190338?text=" data-wa target="_blank" rel="noopener" data-en="Request a free quote">Solicitar cotización gratuita</a>
           </div>
         </div>
@@ -249,7 +249,7 @@ for k in ORDER:
             <p class="lead" data-en="{s['intro'][1]}">{s['intro'][0]}</p>
             <div class="hero-actions" style="margin:0">
               <a class="btn {'btn-navy' if k in ('home',) else ''}" href="https://wa.me/13054190338?text=" data-wa target="_blank" rel="noopener" data-en="Get my quote">Cotizar mi seguro</a>
-              <a class="btn btn-ghost btn-noarrow" href="tel:+17868078559">(786) 807-8559</a>
+              <a class="btn btn-ghost btn-noarrow" href="tel:+13054190338">(305) 419-0338</a>
             </div>
           </div>
           <div class="photo" style="background-image:url(assets/img/services/{k}.jpg)" role="img" aria-label="{s['es']}"><span class="badge" data-icon="{s['icon']}"></span></div>
@@ -336,7 +336,7 @@ def legal_page(file, title, title_en, eyebrow, eyebrow_en, h1, h1_en, intro, int
       <div class="container">
 {cta().replace('<section class="section" style="padding-bottom:0">','').replace('</section>','').replace('      <div class="container">','',1)}    </section>""".rstrip() + "\n")
 
-CONTACT_ES = f"{ENTITY} · hello@trustinsuranceservices.com · (786) 807-8559 · 10505 NW 112th Ave Ste 11, Miami, FL 33178."
+CONTACT_ES = f"{ENTITY} · info@trustinsuranceservices.com · (305) 419-0338 · 10505 NW 112th Ave Ste 11, Miami, FL 33178."
 CONTACT_EN = CONTACT_ES
 
 legal_page("terminos.html", "Términos y condiciones | Trust Insurance Services", "Terms & conditions | Trust Insurance Services",
@@ -390,7 +390,7 @@ legal_page("privacidad.html", "Política de privacidad | Trust Insurance Service
   ("Servicios de terceros", "Third-party services", [("Este sitio enlaza a servicios de terceros, como WhatsApp, Google Maps y redes sociales (Facebook, Instagram, YouTube y TikTok). Al usarlos, aplican sus propias políticas de privacidad, sobre las cuales no tenemos control.", "This site links to third-party services such as WhatsApp, Google Maps and social networks (Facebook, Instagram, YouTube and TikTok). When you use them, their own privacy policies apply, over which we have no control.")]),
   ("Conservación", "Retention", [("Conservamos tu información el tiempo necesario para atenderte, cumplir obligaciones legales y resolver disputas. Después la eliminamos o anonimizamos.", "We keep your information for as long as needed to serve you, meet legal obligations and resolve disputes. After that we delete or anonymize it.")]),
   ("Seguridad", "Security", [("Aplicamos medidas razonables para proteger tu información. Ningún método de transmisión o almacenamiento es completamente seguro, por lo que no podemos garantizar seguridad absoluta. Evita enviar datos muy sensibles (como números de tarjeta o de seguro social) por correo o WhatsApp.", "We apply reasonable measures to protect your information. No method of transmission or storage is completely secure, so we cannot guarantee absolute security. Avoid sending highly sensitive data (such as card or Social Security numbers) by email or WhatsApp.")]),
-  ("Tus opciones y derechos", "Your choices and rights", [("Puedes pedirnos acceder a tu información, corregirla o eliminarla, y optar por no recibir comunicaciones de marketing. Escríbenos a hello@trustinsuranceservices.com y te responderemos lo antes posible.", "You can ask us to access, correct or delete your information, and to opt out of marketing communications. Write to hello@trustinsuranceservices.com and we will reply as soon as possible.")]),
+  ("Tus opciones y derechos", "Your choices and rights", [("Puedes pedirnos acceder a tu información, corregirla o eliminarla, y optar por no recibir comunicaciones de marketing. Escríbenos a info@trustinsuranceservices.com y te responderemos lo antes posible.", "You can ask us to access, correct or delete your information, and to opt out of marketing communications. Write to info@trustinsuranceservices.com and we will reply as soon as possible.")]),
   ("Menores de edad", "Children", [("Este sitio no está dirigido a menores de 18 años y no recopilamos datos de menores de forma intencional.", "This site is not directed at people under 18 and we do not knowingly collect data from minors.")]),
   ("Cambios a esta política", "Changes to this policy", [("Podemos actualizar esta política. Publicaremos la versión vigente en esta página con su fecha de actualización.", "We may update this policy. We will publish the current version on this page with its update date.")]),
   ("Contacto", "Contact", [(CONTACT_ES, CONTACT_EN)]),
@@ -401,7 +401,7 @@ def typ(v, ic, es, en, checked=False):
     return f'<label class="type"><input type="radio" name="tipo" value="{v}"{" checked" if checked else ""}><span><i data-icon="{ic}"></i><b data-en="{en}">{es}</b></span></label>'
 
 write("contacto.html", "Contacto y cotización | Trust Insurance Services", "Contact & quote | Trust Insurance Services",
- "Cotiza gratis tu seguro en Florida. Llámanos al (786) 807-8559 o escríbenos a hello@trustinsuranceservices.com.", f"""
+ "Cotiza gratis tu seguro en Florida. Llámanos al (305) 419-0338 o escríbenos a info@trustinsuranceservices.com.", f"""
     <section class="page-hero gridbg" style="padding-bottom:clamp(32px,5vw,64px)">
       <div class="container">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/inicio" data-en="Home">Inicio</a><span data-en="Contact">Contacto</span></nav>
@@ -455,7 +455,7 @@ write("contacto.html", "Contacto y cotización | Trust Insurance Services", "Con
               <div class="tick">✓</div>
               <h2 data-en="Almost done!">¡Casi listo!</h2>
               <p class="lead" style="margin-inline:auto" data-en="Your email app should have opened with your request ready to send. If not, call us and we'll help right away.">Se debe haber abierto tu app de correo con la solicitud lista para enviar. Si no, llámanos y te atendemos de inmediato.</p>
-              <a class="btn" href="tel:+17868078559">(786) 807-8559</a>
+              <a class="btn" href="tel:+13054190338">(305) 419-0338</a>
             </div>
           </div>
         </form>
@@ -463,8 +463,8 @@ write("contacto.html", "Contacto y cotización | Trust Insurance Services", "Con
         <aside class="reveal" style="--d:.1s">
           <div class="info-card">
             <h3 data-en="Prefer to talk <em>to a person?</em>">¿Prefieres hablar <em>con una persona?</em></h3>
-            <div class="info-item"><small data-en="PHONE">TELÉFONO</small><a href="tel:+17868078559">(786) 807-8559</a></div>
-            <div class="info-item"><small>EMAIL</small><a href="mailto:hello@trustinsuranceservices.com">hello@trustinsuranceservices.com</a></div>
+            <div class="info-item"><small data-en="PHONE">TELÉFONO</small><a href="tel:+13054190338">(305) 419-0338</a></div>
+            <div class="info-item"><small>EMAIL</small><a href="mailto:info@trustinsuranceservices.com">info@trustinsuranceservices.com</a></div>
             <div class="info-item"><small data-en="ADDRESS">DIRECCIÓN</small><span>10505 NW 112th Ave Ste 11,<br>Miami, FL 33178</span></div>
             <a class="btn btn-wa" href="https://wa.me/13054190338?text=" data-wa target="_blank" rel="noopener"><i data-icon="whatsapp"></i><span data-en="Chat on WhatsApp">Escríbenos por WhatsApp</span></a>
             <a class="btn btn-white" href="https://maps.google.com/?q=10505+NW+112th+Ave+Ste+11+Miami+FL+33178" target="_blank" rel="noopener" data-en="Get directions">Cómo llegar</a>
