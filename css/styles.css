@@ -593,3 +593,27 @@ body.page-contact .mobile-bar { display: none; }
 .values .vc-1 { background: #fff; color: var(--navy); }
 .values .vc-1 .mock { background: #eef1f5; box-shadow: none; }
 .values .vc-1 .mock-row { border-bottom-color: rgba(0,29,61,.1); }
+
+/* Qué cubrimos (estilo BoostLab "What we're looking for"): fila de tarjetas; la elegida cambia de color y despliega su texto */
+.lookfor { background: var(--navy-deep); color: var(--ice); overflow: hidden; }
+.lookfor::before { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(90deg, rgba(250,254,255,.07) 1px, transparent 1px); background-size: max(16.666%, 180px) 100%; }
+.lookfor .container { position: relative; }
+.lookfor h2 { margin-bottom: clamp(36px, 5vw, 64px); }
+.lf-row { display: flex; gap: clamp(16px, 2vw, 32px); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-block: 1px solid rgba(250,254,255,.16); }
+.lf-row::-webkit-scrollbar { display: none; }
+.lf-card { flex: 0 0 clamp(280px, 32%, 420px); scroll-snap-align: start; min-height: clamp(380px, 40vw, 520px); padding: clamp(28px, 3vw, 48px); display: flex; flex-direction: column; justify-content: space-between; color: var(--ice); text-decoration: none; background: transparent; transition: background-color .6s; }
+.lf-card.selected { background: var(--orange); }
+.lf-index { font-size: .9rem; font-weight: 600; letter-spacing: .04em; opacity: .85; }
+.lf-title { font: 400 clamp(1.4rem, 2vw, 1.75rem)/1.25 var(--font-body); margin: 0; }
+.lf-desc { max-height: 0; opacity: 0; overflow: hidden; transition: max-height .8s ease-out, opacity .6s ease-out; }
+.lf-card.selected .lf-desc { max-height: 240px; opacity: 1; }
+.lf-desc p { margin: 20px 0 0; font-size: 1rem; line-height: 1.6; }
+.lf-more { display: inline-block; margin-top: 16px; font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.lf-arrows { display: flex; justify-content: flex-end; gap: 20px; margin-top: 22px; }
+.lf-arrows button { background: none; border: 0; padding: 4px; color: var(--ice); cursor: pointer; transition: color .2s, transform .2s; }
+.lf-arrows button:hover { color: var(--orange); }
+.lf-arrows svg { width: 30px; height: 30px; display: block; }
+@media (hover: none), (max-width: 680px) { .lf-card .lf-desc { max-height: none; opacity: 1; } .lf-card { flex-basis: 84%; } }
+
+/* Video a pantalla completa dentro de la home (después de "Por qué elegirnos") */
+.video-hero.is-band { margin-top: 0; height: 100svh; min-height: 420px; }

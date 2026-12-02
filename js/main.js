@@ -139,30 +139,62 @@
     onVals();
   }
 
-  /* ---------- Portada en video con sonido (Nosotros) ---------- */
-  var vh = doc.querySelector('.video-hero');
-  if (vh) {
-    var vid = vh.querySelector('video'), sb = vh.querySelector('.sound-btn');
+  /* ---------- Qué cubrimos: la tarjeta bajo el cursor se marca; las flechas desplazan la fila ---------- */
+  doc.querySelectorAll('[data-lookfor]').forEach(function (sec) {
+    var row = sec.querySelector('.lf-row'), lfCards = sec.querySelectorAll('.lf-card');
+    var pick = function (c) { lfCards.forEach(function (x) { x.classList.toggle('selected', x === c); }); };
+    lfCards.forEach(function (c) {
+      c.addEventListener('mouseenter', function () { pick(c); });
+      c.addEventListener('focus', function () { pick(c); });
+    });
+    sec.querySelectorAll('[data-lf]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var step = lfCards[0].getBoundingClientRect().width + (parseFloat(getComputedStyle(row).columnGap) || 0);
+        row.scrollBy({ left: step * Number(b.dataset.lf), behavior: reduce ? 'auto' : 'smooth' });
+      });
+    });
+    pick(lfCards[0]);
+  });
+
+  /* ---------- Videos con sonido: portada de Nosotros y banda de la home ---------- */
+  var videos = doc.querySelectorAll('.video-hero');
+  if (videos.length) {
     var fit = function () {
       var tb = doc.querySelector('.topbar'), hd = doc.querySelector('.site-header');
       root.style.setProperty('--topbar-h', (tb ? tb.offsetHeight : 0) + 'px');
       root.style.setProperty('--header-h', (hd ? hd.offsetHeight : 0) + 'px');
     };
-    var paint = function () {
-      sb.classList.toggle('on', !vid.muted);
-      sb.setAttribute('aria-pressed', String(!vid.muted));
-      var label = vid.muted ? T('Activar sonido', 'Turn sound on') : T('Silenciar', 'Mute');
-      sb.setAttribute('aria-label', label); sb.title = label;
-    };
     fit(); addEventListener('resize', fit);
-    // Se intenta con sonido; si el navegador lo bloquea, arranca en silencio y el botón lo activa.
-    vid.muted = false;
-    var tryPlay = vid.play();
-    if (tryPlay && tryPlay.catch) tryPlay.catch(function () { vid.muted = true; vid.play().catch(function () {}); paint(); });
-    sb.addEventListener('click', function () { vid.muted = !vid.muted; if (vid.paused) vid.play().catch(function () {}); paint(); });
-    vid.addEventListener('volumechange', paint);
-    doc.addEventListener('click', function (e) { if (e.target.closest('.lang-switch')) paint(); });
-    paint();
+    videos.forEach(function (vh) {
+      var vid = vh.querySelector('video'), sb = vh.querySelector('.sound-btn');
+      var paint = function () {
+        sb.classList.toggle('on', !vid.muted);
+        sb.setAttribute('aria-pressed', String(!vid.muted));
+        var label = vid.muted ? T('Activar sonido', 'Turn sound on') : T('Silenciar', 'Mute');
+        sb.setAttribute('aria-label', label); sb.title = label;
+      };
+      // Se intenta con sonido; si el navegador lo bloquea, arranca en silencio y el botón lo activa.
+      var start = function () {
+        vid.muted = false;
+        var p = vid.play();
+        if (p && p.catch) p.catch(function () { vid.muted = true; vid.play().catch(function () {}); paint(); });
+        paint();
+      };
+      sb.addEventListener('click', function () { vid.muted = !vid.muted; if (vid.paused) vid.play().catch(function () {}); paint(); });
+      vid.addEventListener('volumechange', paint);
+      doc.addEventListener('click', function (e) { if (e.target.closest('.lang-switch')) paint(); });
+      paint();
+      if (vh.hasAttribute('data-play-visible') && 'IntersectionObserver' in window) {
+        // En mitad de la página solo suena mientras está en pantalla.
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { if (vid.paused) start(); } else if (!vid.paused) { vid.pause(); }
+          });
+        }, { threshold: 0.5 }).observe(vh);
+      } else {
+        start();
+      }
+    });
   }
 
   /* ---------- Asistente de cotización (contacto) ---------- */

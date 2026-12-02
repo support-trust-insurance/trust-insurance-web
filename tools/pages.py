@@ -154,28 +154,63 @@ write("nosotros.html", "Nosotros | Trust Insurance Services", "About | Trust Ins
       </div>
     </section>
 
-    <section class="section bg-cream">
+    <!-- TESTIMONIOS -->
+    <section class="section bg-sky" data-carousel>
       <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow" data-en="How we work">Cómo trabajamos</p>
-          <h2 data-en="A simple process, <em>a clear result</em>">Un proceso simple, <em>un resultado claro</em></h2>
+        <div class="carousel-top reveal">
+          <div>
+            <p class="eyebrow" data-en="Testimonials">Testimonios</p>
+            <h2 data-en="What our <em>clients</em> say">Lo que dicen nuestros <em>clientes</em></h2>
+          </div>
+          <div class="carousel-ctrl"><button class="round" data-dir="-1" aria-label="Anterior / Previous">←</button><button class="round" data-dir="1" aria-label="Siguiente / Next">→</button></div>
         </div>
-        <div class="steps">
-          <div class="step reveal"><h3 data-en="Listen">Escuchamos</h3><p data-en="We learn about you, your family or your business, and your budget.">Conocemos tu situación, tu familia o negocio y tu presupuesto.</p></div>
-          <div class="step reveal" style="--d:.12s"><h3 data-en="Compare">Comparamos</h3><p data-en="We review 100+ options and highlight the real differences.">Revisamos más de 100 opciones y destacamos las diferencias reales.</p></div>
-          <div class="step reveal" style="--d:.24s"><h3 data-en="Accompany">Acompañamos</h3><p data-en="We support you with changes, questions and claims.">Te apoyamos con cambios, dudas y reclamos.</p></div>
+        <div class="carousel" tabindex="0" aria-label="Testimonios">
+          <figure class="quote" style="margin:0"><span class="mark">“</span><blockquote data-en="In minutes they compared several insurers and explained every coverage without rushing. I ended up with a plan that fits my budget and better coverage than I had.">En minutos compararon varias aseguradoras y me explicaron cada cobertura sin prisas. Terminé con un plan que se ajusta a mi presupuesto y cobertura superior a la que tenía.</blockquote><footer><span class="avatar"><img src="assets/img/people/maria.jpg" alt="" width="46" height="46" loading="lazy"></span><div><cite>María Gonzales</cite><small data-en="Auto insurance">Seguro de Auto</small></div></footer></figure>
+          <figure class="quote" style="margin:0"><span class="mark">“</span><blockquote data-en="I needed to protect my house and belongings. They guided me with clear options, deductibles and exclusions. I got a solid policy and felt transparency throughout.">Necesitaba proteger mi casa y contenidos. Me guiaron con opciones claras, deducibles y exclusiones. Conseguí una póliza sólida y sentí transparencia en todo momento.</blockquote><footer><span class="avatar"><img src="assets/img/people/carlos.jpg" alt="" width="46" height="46" loading="lazy"></span><div><cite>Carlos Mendez</cite><small data-en="Home insurance">Seguro de Hogar</small></div></footer></figure>
+          <figure class="quote" style="margin:0"><span class="mark">“</span><blockquote data-en="I was looking for a plan with a good doctor network. They helped me understand copays and limits and choose something flexible for my family.">Buscaba un plan con buena red de médicos. Me ayudaron a entender copagos y límites, y a elegir algo flexible para mi familia.</blockquote><footer><span class="avatar"><img src="assets/img/people/valentina.jpg" alt="" width="46" height="46" loading="lazy"></span><div><cite>Valentina Rojas</cite><small data-en="Health insurance">Seguro de Salud</small></div></footer></figure>
+          <figure class="quote" style="margin:0"><span class="mark">“</span><blockquote data-en="They analyzed my activity and particular risks and adjusted the policy to meet my contract requirements and avoid legal surprises.">Analizaron mi actividad y riesgos particulares. Ajustaron la póliza para cumplir requisitos de mis contratos y evitar sorpresas legales.</blockquote><footer><span class="avatar"><img src="assets/img/people/jorge.jpg" alt="" width="46" height="46" loading="lazy"></span><div><cite>Jorge Castillo</cite><small data-en="Commercial insurance">Seguro Comercial</small></div></footer></figure>
+          <figure class="quote" style="margin:0"><span class="mark">“</span><blockquote data-en="I had questions about water damage coverage. They answered fast with practical examples. I'm at ease with the policy I bought.">Tuve consultas sobre coberturas por daños de agua. Respondieron rápido y con ejemplos prácticos. Me quedo tranquilo con la póliza que contraté.</blockquote><footer><span class="avatar"><img src="assets/img/people/ricardo.jpg" alt="" width="46" height="46" loading="lazy"></span><div><cite>Ricardo Torres</cite><small data-en="Home insurance">Seguro de Hogar</small></div></footer></figure>
+          <figure class="quote" style="margin:0"><span class="mark">“</span><blockquote data-en="I thought it would be super expensive with a new driver at home. They found competitive alternatives and showed me how to optimize the premium without losing protection.">Pensé que sería carísimo por tener un conductor nuevo en casa. Encontraron alternativas competitivas y me explicaron cómo optimizar la prima sin perder protección.</blockquote><footer><span class="avatar"><img src="assets/img/people/ana.jpg" alt="" width="46" height="46" loading="lazy"></span><div><cite>Ana Paredes</cite><small data-en="Auto insurance">Seguro de Auto</small></div></footer></figure>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section lookfor" data-lookfor>
       <div class="container">
-        <div class="section-head reveal"><p class="eyebrow" data-en="What we cover">Qué cubrimos</p><h2 data-en="Four ways to <em>protect yourself</em>">Cuatro formas de <em>protegerte</em></h2></div>
-        <div class="other">
-          <a href="/seguro-auto" class="reveal" data-en="Auto insurance">Seguro de Auto</a>
-          <a href="/seguro-hogar" class="reveal" style="--d:.06s" data-en="Home insurance">Seguro de Hogar</a>
-          <a href="/seguro-comercial" class="reveal" style="--d:.12s" data-en="Commercial insurance">Seguro Comercial</a>
-          <a href="/seguro-salud" class="reveal" style="--d:.18s" data-en="Health insurance">Seguro de Salud</a>
+        <h2 class="reveal" data-en="Four ways to <em>protect yourself</em>">Cuatro formas de <em>protegerte</em></h2>
+        <div class="lf-row">
+          <a class="lf-card" href="/seguro-auto">
+            <small class="lf-index">/01</small>
+            <div class="lf-content">
+              <h3 class="lf-title" data-en="Auto insurance">Seguro de Auto</h3>
+              <div class="lf-desc"><p data-en="Full coverage at accessible prices. We compare 100+ options, even if you have a new driver at home.">Coberturas completas a precios accesibles. Comparamos más de 100 opciones, incluso si tienes un conductor nuevo en casa.</p><span class="lf-more" data-en="See auto insurance →">Ver seguro de auto →</span></div>
+            </div>
+          </a>
+          <a class="lf-card" href="/seguro-hogar">
+            <small class="lf-index">/02</small>
+            <div class="lf-content">
+              <h3 class="lf-title" data-en="Home insurance">Seguro de Hogar</h3>
+              <div class="lf-desc"><p data-en="Plans for owners, renters and mobile homes, adjusted to your property's location and value.">Planes para propietarios, inquilinos y casas móviles, ajustados a la ubicación y al valor de tu inmueble.</p><span class="lf-more" data-en="See home insurance →">Ver seguro de hogar →</span></div>
+            </div>
+          </a>
+          <a class="lf-card" href="/seguro-comercial">
+            <small class="lf-index">/03</small>
+            <div class="lf-content">
+              <h3 class="lf-title" data-en="Commercial insurance">Seguro Comercial</h3>
+              <div class="lf-desc"><p data-en="Liability, property and inventory, tailored to your activity and your contract requirements.">Responsabilidad civil, propiedad e inventario, ajustados a tu actividad y a los requisitos de tus contratos.</p><span class="lf-more" data-en="See commercial insurance →">Ver seguro comercial →</span></div>
+            </div>
+          </a>
+          <a class="lf-card" href="/seguro-salud">
+            <small class="lf-index">/04</small>
+            <div class="lf-content">
+              <h3 class="lf-title" data-en="Health insurance">Seguro de Salud</h3>
+              <div class="lf-desc"><p data-en="Individual and family plans with a good medical network and copays you understand from the start.">Planes individuales y familiares con buena red médica y copagos que entiendes desde el principio.</p><span class="lf-more" data-en="See health insurance →">Ver seguro de salud →</span></div>
+            </div>
+          </a>
+        </div>
+        <div class="lf-arrows">
+          <button type="button" data-lf="-1" aria-label="Anterior / Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button type="button" data-lf="1" aria-label="Siguiente / Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         </div>
       </div>
     </section>
