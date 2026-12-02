@@ -264,7 +264,7 @@ p { margin: 0 0 1em; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 40px; padding-bottom: 64px; position: relative; z-index: 1; }
 .footer-grid h4 { font: 700 .74rem var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--orange); margin-bottom: 18px; }
 .footer-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.footer-grid a { text-decoration: none; } .footer-grid a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.footer-grid a { text-decoration: none; } .footer-grid a:hover { color: #fff; text-decoration: none; }
 .footer-brand img { height: 64px; width: auto; margin: -8px 0 14px; }
 .footer-brand p { max-width: 34ch; font-size: .94rem; }
 .social { display: flex; gap: 10px; margin-top: 18px; }
