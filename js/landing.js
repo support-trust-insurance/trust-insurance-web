@@ -161,6 +161,27 @@
     update();
   }
 
+  /* ---------- Reseñas: el carrusel avanza solo y se detiene al interactuar ---------- */
+  var rv = doc.querySelector('.lp-reviews .carousel');
+  if (rv && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var rvTimer = null, rvPaused = false, rvVisible = false;
+    var rvStep = function () {
+      if (rvPaused || !rvVisible || doc.hidden) return;
+      var card = rv.querySelector('.quote'), gap = 20;
+      var atEnd = rv.scrollLeft + rv.clientWidth >= rv.scrollWidth - 4;
+      if (atEnd) rv.scrollTo({ left: 0, behavior: 'smooth' });
+      else rv.scrollBy({ left: rv.clientWidth + gap, behavior: 'smooth' });
+    };
+    var rvStart = function () { if (!rvTimer) rvTimer = setInterval(rvStep, 3500); };
+    ['mouseenter', 'focusin', 'touchstart', 'pointerdown'].forEach(function (ev) { rv.parentNode.addEventListener(ev, function () { rvPaused = true; }, { passive: true }); });
+    ['mouseleave', 'focusout'].forEach(function (ev) { rv.parentNode.addEventListener(ev, function () { rvPaused = false; }); });
+    rv.parentNode.addEventListener('touchend', function () { setTimeout(function () { rvPaused = false; }, 4000); }, { passive: true });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (en) { rvVisible = en[0].isIntersecting; }, { threshold: .3 }).observe(rv);
+    } else rvVisible = true;
+    rvStart();
+  }
+
   /* ---------- Página de gracias ---------- */
   if (doc.querySelector('[data-thanks-page]')) {
     var saved = null;

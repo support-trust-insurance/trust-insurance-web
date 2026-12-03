@@ -219,7 +219,7 @@ html[lang="en"] .lp-form-es, html:not([lang="en"]) .lp-form-en { display: none; 
   .lp-why-card { transform: none; min-height: 0; }
 
   .lp-hero-grid, .lp-choose { grid-template-columns: minmax(0, 1fr); }
-  .lp-hero .lp-form { order: -1; }
+  .lp-hero .chips { display: none; }
   .lp-hero::before { background: linear-gradient(180deg, rgba(0,19,43,.82), rgba(0,29,61,.74)), url(../assets/couple-holding-small-house-medium-shot.jpg) center / cover no-repeat; }
 }
 @media (max-width: 680px) {
@@ -294,3 +294,19 @@ html[lang="en"] .lp-form-es, html:not([lang="en"]) .lp-form-en { display: none; 
 
 /* Reseñas: el carrusel se desplaza por dentro y nunca ensancha la página */
 .lp-section[data-carousel] { overflow-x: clip; }
+
+/* Reseñas con estilo de tarjeta de reseña: avatar, nombre, cinco estrellas y texto sencillo */
+.lp-reviews .quote { flex: 0 0 calc((100% - 40px) / 3); gap: 12px; padding: 22px; border-radius: 16px; background: #fff; border: 1px solid #e3e7ec; box-shadow: none; }
+.lp-reviews .rv-head { display: flex; align-items: center; gap: 12px; }
+.lp-reviews .avatar { width: 44px; height: 44px; overflow: hidden; }
+.lp-reviews .avatar img { width: 100%; height: 100%; object-fit: cover; }
+.lp-reviews .quote cite { font-size: .95rem; color: var(--navy); }
+.lp-reviews .quote small { font-size: .78rem; }
+.lp-reviews .rv-stars { display: flex; gap: 2px; }
+.lp-reviews .rv-stars svg { width: 20px; height: 20px; fill: #fbbc04; }
+.lp-reviews .quote blockquote { font: 400 .95rem/1.6 var(--font-body); color: #3c4043; }
+
+/* Reseñas de tres en tres: siempre se ven tarjetas completas, nunca cortadas */
+.lp-reviews .carousel { padding: 4px 0 24px; margin: 0; gap: 20px; }
+@media (max-width: 960px) { .lp-reviews .quote { flex-basis: calc((100% - 20px) / 2); } }
+@media (max-width: 680px) { .lp-reviews .quote { flex-basis: 100%; } }
