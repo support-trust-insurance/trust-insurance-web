@@ -146,12 +146,12 @@
   });
 
   /* ---------- Tarjetas que se abren con el scroll ---------- */
-  var track = doc.getElementById('lp-why-track');
-  if (track) {
-    var stage = track.querySelector('.lp-why'), pin = track.querySelector('.lp-why-stage'), raf = 0;
+  var whyTrack = doc.getElementById('lp-why-track');
+  if (whyTrack) {
+    var stage = whyTrack.querySelector('.lp-why'), pin = whyTrack.querySelector('.lp-why-stage'), raf = 0;
     var update = function () {
       raf = 0;
-      var r = track.getBoundingClientRect(), range = r.height - pin.offsetHeight;
+      var r = whyTrack.getBoundingClientRect(), range = r.height - pin.offsetHeight;
       var p = range > 0 ? (92 - r.top) / range : 1;
       p = Math.max(0, Math.min(1, p * 1.1));
       stage.style.setProperty('--p', (1 - Math.pow(1 - p, 2)).toFixed(3));
