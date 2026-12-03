@@ -310,3 +310,21 @@ html[lang="en"] .lp-form-es, html:not([lang="en"]) .lp-form-en { display: none; 
 .lp-reviews .carousel { padding: 4px 0 24px; margin: 0; gap: 20px; }
 @media (max-width: 960px) { .lp-reviews .quote { flex-basis: calc((100% - 20px) / 2); } }
 @media (max-width: 680px) { .lp-reviews .quote { flex-basis: 100%; } }
+
+/* Botones de llamada con el número visible */
+.lp-call-num { font-size: .92rem; font-weight: 700; letter-spacing: .02em; white-space: nowrap; }
+.mobile-bar .lp-bar-call { white-space: nowrap; letter-spacing: .01em; gap: 0; }
+.mobile-bar .lp-bar-call .ic { margin-right: 6px; }
+@media (max-width: 680px) {
+  .lp-call { gap: 6px; padding-inline: 10px; }
+  .lp-call-num { font-size: .8rem; }
+}
+@media (max-width: 400px) {
+  .lp-logo img { height: 30px; }
+  .lp-header-inner { gap: 8px; padding-left: 12px; }
+  .lp-header-actions { gap: 6px; }
+  .lp-call svg { display: none; }
+  .lp-call-num { font-size: .74rem; }
+  .mobile-bar .lp-bar-call .ic { display: none; }
+  .mobile-bar a { font-size: .66rem; }
+}
